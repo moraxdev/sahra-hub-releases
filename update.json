@@ -1,0 +1,14 @@
+{
+  "windows": {
+    "version": "0.1.0",
+    "build": 1,
+    "notes": "First release: install, update and download all Sahra apps.",
+    "force": false,
+    "minBuild": 0,
+    "installer": {
+      "url": "https://raw.githubusercontent.com/moraxdev/sahra-hub-releases/main/installers/SahraHub-Setup-0.1.0.exe",
+      "signature": "5e8518257e73ae8144beabeb75186294be226bdcc22593a87a0a931540d28c15bbc6e347969d021addbb79cd8062fa6cee99f77d0fe392527ce265c23c422c0b",
+      "size": 4014367
+    }
+  }
+}
