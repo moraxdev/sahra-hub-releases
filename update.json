@@ -1,14 +1,14 @@
 {
   "windows": {
-    "version": "0.1.0",
-    "build": 1,
-    "notes": "First release: install, update and download all Sahra apps.",
+    "version": "0.2.0",
+    "build": 2,
+    "notes": "New design: dark glass look with a sidebar, matching PMO Toolkit.",
     "force": false,
     "minBuild": 0,
     "installer": {
-      "url": "https://raw.githubusercontent.com/moraxdev/sahra-hub-releases/main/installers/SahraHub-Setup-0.1.0.exe",
-      "signature": "5e8518257e73ae8144beabeb75186294be226bdcc22593a87a0a931540d28c15bbc6e347969d021addbb79cd8062fa6cee99f77d0fe392527ce265c23c422c0b",
-      "size": 4014367
+      "url": "https://raw.githubusercontent.com/moraxdev/sahra-hub-releases/main/installers/SahraHub-Setup-0.2.0.exe",
+      "signature": "3522129ed081e298d8a52a63e6e9a70ca142843c8ed9f170d435908d0cc2847b04cb2fbb2b3734276624976a21c58e50a1b2fe98d2cae0fe93eb1dd01f44430f",
+      "size": 3608284
     }
   }
 }
