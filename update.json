@@ -1,22 +1,22 @@
 {
   "windows": {
-    "version": "0.2.0",
-    "build": 2,
-    "notes": "New design: dark glass look with a sidebar, matching PMO Toolkit.",
+    "version": "0.2.1",
+    "build": 3,
+    "notes": "New app icon.",
     "force": false,
     "minBuild": 0,
     "installer": {
-      "url": "https://raw.githubusercontent.com/moraxdev/sahra-hub-releases/main/installers/SahraHub-Setup-0.2.0.exe",
-      "signature": "3522129ed081e298d8a52a63e6e9a70ca142843c8ed9f170d435908d0cc2847b04cb2fbb2b3734276624976a21c58e50a1b2fe98d2cae0fe93eb1dd01f44430f",
-      "size": 3608284
+      "url": "https://raw.githubusercontent.com/moraxdev/sahra-hub-releases/main/installers/SahraHub-Setup-0.2.1.exe",
+      "signature": "f1a68d6592deb0ea64e3c1f22096effc735fb0c3aafc5f3c93918ed46d63ecd5183568764a0ff823e8c6500281e6894e5d9f35cede331c9782103d436f57b70f",
+      "size": 3745994
     }
   },
   "android": {
-    "version": "0.1.0",
-    "code": 1,
-    "url": "https://raw.githubusercontent.com/moraxdev/sahra-hub-releases/main/android/SahraHub-0.1.0.apk",
-    "size": 980734,
-    "sha256": "3d2c896c3e88ac518ea1650796f856d06320677cefb140955de9d075c3078702",
-    "notes": "First Android release: install and update Sahra apps on your phone."
+    "version": "0.1.1",
+    "code": 2,
+    "url": "https://raw.githubusercontent.com/moraxdev/sahra-hub-releases/main/android/SahraHub-0.1.1.apk",
+    "size": 1114364,
+    "sha256": "93209fac751797b1170104c78003d7f8ba86232b9b5cd6d148047e56c1a3b4b1",
+    "notes": "New app icon."
   }
 }
