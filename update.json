@@ -10,5 +10,13 @@
       "signature": "3522129ed081e298d8a52a63e6e9a70ca142843c8ed9f170d435908d0cc2847b04cb2fbb2b3734276624976a21c58e50a1b2fe98d2cae0fe93eb1dd01f44430f",
       "size": 3608284
     }
+  },
+  "android": {
+    "version": "0.1.0",
+    "code": 1,
+    "url": "https://raw.githubusercontent.com/moraxdev/sahra-hub-releases/main/android/SahraHub-0.1.0.apk",
+    "size": 980734,
+    "sha256": "3d2c896c3e88ac518ea1650796f856d06320677cefb140955de9d075c3078702",
+    "notes": "First Android release: install and update Sahra apps on your phone."
   }
 }
