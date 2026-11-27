@@ -1,22 +1,22 @@
 {
   "windows": {
-    "version": "0.2.1",
-    "build": 3,
-    "notes": "New app icon.",
+    "version": "0.3.0",
+    "build": 4,
+    "notes": "Each app now shows its own icon.",
     "force": false,
     "minBuild": 0,
     "installer": {
-      "url": "https://raw.githubusercontent.com/moraxdev/sahra-hub-releases/main/installers/SahraHub-Setup-0.2.1.exe",
-      "signature": "f1a68d6592deb0ea64e3c1f22096effc735fb0c3aafc5f3c93918ed46d63ecd5183568764a0ff823e8c6500281e6894e5d9f35cede331c9782103d436f57b70f",
-      "size": 3745994
+      "url": "https://raw.githubusercontent.com/moraxdev/sahra-hub-releases/main/installers/SahraHub-Setup-0.3.0.exe",
+      "signature": "676c8ac9223b07206c6d4e5a2a5ba1f68594c73b6f2e251ac27b4e10f7f31020721effc46059999012c8b3ef42205ce124daaee548268c7a972f8e4428564209",
+      "size": 3746971
     }
   },
   "android": {
-    "version": "0.1.1",
-    "code": 2,
-    "url": "https://raw.githubusercontent.com/moraxdev/sahra-hub-releases/main/android/SahraHub-0.1.1.apk",
-    "size": 1114364,
-    "sha256": "93209fac751797b1170104c78003d7f8ba86232b9b5cd6d148047e56c1a3b4b1",
-    "notes": "New app icon."
+    "version": "0.2.0",
+    "code": 3,
+    "url": "https://raw.githubusercontent.com/moraxdev/sahra-hub-releases/main/android/SahraHub-0.2.0.apk",
+    "size": 1114353,
+    "sha256": "6ae031505cfb5f3e407ca170b4c4f7989bd11332495ab78dfcc2317f4409465e",
+    "notes": "Each app now shows its own icon."
   }
 }
